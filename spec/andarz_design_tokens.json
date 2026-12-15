@@ -1,0 +1,232 @@
+{
+ "meta": {
+  "name": "Andarz design tokens",
+  "version": 2,
+  "note": "Contrast ratios are WCAG 2.1 (relative luminance). Text pairs are >= 4.5 (body text >= 7); UI outlines and chart lines/markers are >= 3.",
+  "fontFamily": "Vazirmatn (OFL) - weights 300 (display figures only), 400, 500, 700",
+  "defaultTheme": "dark",
+  "look": "v2 Ledger (D-UI2): graphite tonal surfaces, emerald firouzeh, gold saffron, coral anar; light display figures over medium labels."
+ },
+ "themes": {
+  "dark": {
+   "colors": {
+    "bg": "#0D0E10",
+    "surface": "#15171B",
+    "surfaceAlt": "#1C1E24",
+    "surfaceHigh": "#24272E",
+    "divider": "#2C2F37",
+    "outline": "#737A86",
+    "text": "#F5F5F4",
+    "textMuted": "#A3A79C",
+    "firouzeh": "#4AE390",
+    "onFirouzeh": "#05190D",
+    "firouzehContainer": "#123623",
+    "saffron": "#E0B667",
+    "onSaffron": "#231600",
+    "saffronContainer": "#352A12",
+    "anar": "#FF7166",
+    "anarFill": "#C9342A",
+    "onAnarFill": "#FFFFFF",
+    "anarContainer": "#3E1714",
+    "lapis": "#8FA8FF",
+    "lapisContainer": "#18213F",
+    "violet": "#B79CFF"
+   },
+   "contrast": {
+    "text on bg": 17.7,
+    "textMuted on bg": 7.88,
+    "text on surface": 16.45,
+    "textMuted on surface": 7.32,
+    "text on surfaceAlt": 15.27,
+    "textMuted on surfaceAlt": 6.79,
+    "text on surfaceHigh": 13.7,
+    "textMuted on surfaceHigh": 6.1,
+    "firouzeh on bg": 11.66,
+    "saffron on bg": 10.17,
+    "anar on bg": 7.18,
+    "lapis on bg": 8.47,
+    "outline on bg": 4.47,
+    "firouzeh on surface": 10.84,
+    "saffron on surface": 9.45,
+    "anar on surface": 6.67,
+    "lapis on surface": 7.87,
+    "outline on surface": 4.15,
+    "firouzeh on surfaceAlt": 10.06,
+    "saffron on surfaceAlt": 8.77,
+    "anar on surfaceAlt": 6.19,
+    "lapis on surfaceAlt": 7.31,
+    "outline on surfaceAlt": 3.85,
+    "outline on surfaceHigh": 3.46,
+    "onFirouzeh on firouzeh": 11.01,
+    "onSaffron on saffron": 9.32,
+    "onAnarFill on anarFill": 5.24,
+    "chip firouzeh on firouzehContainer": 8.04,
+    "chip saffron on saffronContainer": 7.41,
+    "chip anar on anarContainer": 5.84,
+    "chip lapis on lapisContainer": 6.94,
+    "chart firouzeh on surface": 10.84,
+    "chart lapis on surface": 7.87,
+    "chart saffron on surface": 9.45,
+    "chart anar on surface": 6.67,
+    "chart violet on surface": 7.87
+   },
+   "chartSeries": [
+    "#4AE390",
+    "#8FA8FF",
+    "#E0B667",
+    "#FF7166",
+    "#B79CFF"
+   ]
+  },
+  "light": {
+   "colors": {
+    "bg": "#F3F3F0",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EAEAE5",
+    "surfaceHigh": "#E0E0DA",
+    "divider": "#D3D3CB",
+    "outline": "#74776D",
+    "text": "#0D0E10",
+    "textMuted": "#4E5249",
+    "firouzeh": "#0A7342",
+    "onFirouzeh": "#FFFFFF",
+    "firouzehContainer": "#D3F2E0",
+    "saffron": "#835A00",
+    "onSaffron": "#231600",
+    "saffronFill": "#E0B667",
+    "saffronContainer": "#F6EAD0",
+    "anar": "#B3261E",
+    "anarFill": "#B3261E",
+    "onAnarFill": "#FFFFFF",
+    "anarContainer": "#FADCD8",
+    "lapis": "#2F4AC4",
+    "lapisContainer": "#DDE3FB",
+    "violet": "#6B4FD1"
+   },
+   "contrast": {
+    "text on bg": 17.37,
+    "textMuted on bg": 7.19,
+    "text on surface": 19.31,
+    "textMuted on surface": 7.99,
+    "text on surfaceAlt": 16.0,
+    "textMuted on surfaceAlt": 6.62,
+    "text on surfaceHigh": 14.57,
+    "textMuted on surfaceHigh": 6.03,
+    "firouzeh on bg": 5.33,
+    "saffron on bg": 5.51,
+    "anar on bg": 5.88,
+    "lapis on bg": 6.52,
+    "outline on bg": 4.1,
+    "firouzeh on surface": 5.93,
+    "saffron on surface": 6.13,
+    "anar on surface": 6.54,
+    "lapis on surface": 7.25,
+    "outline on surface": 4.56,
+    "firouzeh on surfaceAlt": 4.91,
+    "saffron on surfaceAlt": 5.08,
+    "anar on surfaceAlt": 5.42,
+    "lapis on surfaceAlt": 6.0,
+    "outline on surfaceAlt": 3.78,
+    "outline on surfaceHigh": 3.44,
+    "onFirouzeh on firouzeh": 5.93,
+    "onSaffron on saffronFill": 9.32,
+    "onAnarFill on anarFill": 6.54,
+    "chip firouzeh on firouzehContainer": 4.95,
+    "chip saffron on saffronContainer": 5.13,
+    "chip anar on anarContainer": 5.07,
+    "chip lapis on lapisContainer": 5.68,
+    "chart firouzeh on surface": 5.93,
+    "chart lapis on surface": 7.25,
+    "chart anar on surface": 6.54,
+    "chart violet on surface": 5.73,
+    "chart saffron (series #B87300) on surface": 3.82
+   },
+   "chartSeries": [
+    "#0A7342",
+    "#2F4AC4",
+    "#B87300",
+    "#B3261E",
+    "#6B4FD1"
+   ],
+   "chartSeriesNote": "Series 3 (#B87300) is a chart-only amber: 3.82:1 on surface (>= 3:1 for graphical objects). Never use it for text; text uses colors.saffron (#835A00, 5.9:1)."
+  }
+ },
+ "semantics": {
+  "allowed_or_profit": "firouzeh",
+  "caution_or_grade1_only": "saffron",
+  "redline_or_loss": "anar",
+  "info_or_chart": "lapis",
+  "rule": "Colour is never the only signal: pair it with an icon and a +/- sign or a text label."
+ },
+ "shape": {
+  "radiusSmall": 10,
+  "radiusMedium": 16,
+  "radiusLarge": 20,
+  "radiusSheet": 28,
+  "unit": "dp"
+ },
+ "spacing": {
+  "grid": 4,
+  "scale": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   32,
+   48
+  ],
+  "screenHorizontalPadding": 16,
+  "cardPadding": 16,
+  "minTouchTarget": 48,
+  "unit": "dp"
+ },
+ "typography": {
+  "unit": "sp",
+  "lineHeightFactorFa": 1.6,
+  "scale": {
+   "display": {
+    "size": 32,
+    "weight": 700
+   },
+   "headline": {
+    "size": 24,
+    "weight": 700
+   },
+   "title": {
+    "size": 18,
+    "weight": 700
+   },
+   "bodyLarge": {
+    "size": 16,
+    "weight": 400
+   },
+   "body": {
+    "size": 15,
+    "weight": 400
+   },
+   "label": {
+    "size": 12,
+    "weight": 500
+   }
+  },
+  "numerals": "Use tabular figures where the font supports them; money and R values are always wrapped in an LTR isolate."
+ },
+ "elevation": "Tonal: express depth with surface/surfaceAlt/surfaceHigh, not drop shadows (dark theme). Light theme may use 1-2dp shadows.",
+ "motion": {
+  "durationsMs": {
+   "fast": 150,
+   "standard": 250,
+   "emphasized": 400
+  },
+  "easing": "Material standard; no bouncy or celebratory animation anywhere (a trading-discipline app never cheers for a win).",
+  "reduceMotion": "Respect the system animation scale: at 0 skip all non-essential transitions."
+ },
+ "iconConcept": {
+  "foreground": "upright tapered alef stroke in firouzeh, inside the adaptive-icon safe zone",
+  "accent": "short saffron bar under the stroke",
+  "background": "graphite #1C1E24 to #0D0E10 vertical gradient",
+  "monochrome": "alef stroke only (themed icon)"
+ }
+}
